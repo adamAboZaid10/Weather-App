@@ -1,6 +1,7 @@
 # weather_app
 
-A new Flutter project.
+this project to get weather app in any country .
+use free google api .
 
 ## Getting Started
 
